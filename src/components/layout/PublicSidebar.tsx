@@ -73,7 +73,7 @@ export const PublicSidebar: React.FC<PublicSidebarProps> = ({
         <div className="flex h-[84px] shrink-0 items-center border-b border-white/10 px-5">
           <div className="min-w-0 flex-1">
             <div className="truncate text-[15px] font-bold tracking-tight text-white">
-              PANGAN MALUKU
+              DAPARAKU
             </div>
             <p className="mt-1 truncate text-[10px] text-emerald-50/70">
               Provinsi Maluku · Data PIHPS
